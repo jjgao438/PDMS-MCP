@@ -1,0 +1,18 @@
+# local export / build artifacts
+_export/
+__pycache__/
+*.pyc
+*.pyo
+*.bak
+*.bak_*
+
+# local scratch / working notes
+status.md
+_备份_待删_*/
+%D%/
+*.tmp_pdmsmcp
+
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db

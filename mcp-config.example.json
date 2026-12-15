@@ -1,0 +1,22 @@
+{
+  "_comment": "Generic MCP config for clients that read mcpServers (Claude Desktop, etc.). Replace the install dir, Python path and PDMS settings with the values of the target machine. ZCode users should run install.py instead, which writes the mcp.servers section of ~/.zcode/cli/config.json.",
+  "mcpServers": {
+    "pdms": {
+      "command": "C:\\Path\\To\\Python312\\python.exe",
+      "args": [
+        "-u",
+        "-I",
+        "C:\\Path\\To\\pdms-mcp-portable-20261214\\server\\pdms_mcp.py"
+      ],
+      "env": {
+        "PDMS_MCP_PDMS_DIR": "D:\\AVEVA\\Plant\\PDMS12.1.SP4",
+        "PDMS_MCP_PROJECT": "Sample",
+        "PDMS_MCP_USERPASS": "SAMPLE/SAMPLE",
+        "PDMS_MCP_MDB": "/SAMPLE",
+        "PDMS_MCP_MODULE": "Design",
+        "PDMS_MCP_LOG_LEVEL": "INFO",
+        "PDMS_MCP_KNOWLEDGE_DIR": "C:\\Path\\To\\pdms-mcp-portable-20261214\\knowledge-aveva"
+      }
+    }
+  }
+}
